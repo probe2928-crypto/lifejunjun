@@ -63,6 +63,7 @@ const OUT=(els,t,d=0.2)=>T(els,t,d,{opacity:[1,0],scale:[1,1.06],blur:[0,10]},'i
 const IN=(els,t,d=0.3,st=0)=>T(els,t,d,{opacity:[0,1],y:[36,0]},'out',st);
 const POP=(el,t)=>T(el,t,0.35,{opacity:[0,1],scale:[1.5,1]},'back');
 const FL=t=>T('#fl',t,0.16,{opacity:[0.3,0]},'out');
+set('#fl',0,{opacity:0});
 set(['#a1','#a2','#tag'],0,{opacity:1});
 T('#a2',3.3,0.18,{scale:[1,1.08]},'out'); T('#a2',3.48,0.25,{scale:[1.08,1]},'inOut');
 OUT(['#a1','#a2','#tag'],5.1);
