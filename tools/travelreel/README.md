@@ -4,7 +4,8 @@
 피드백 누적: 흔들림 싫음(손떨림 보정 필수), AI 남자 성우 멘트 넣기, '코인' 단어 금지(비즈니스·투자·AI 행사로), 촌스러운 글씨·싼 티 금지, 잘 나가는 여행 릴스 수준.
 
 ## 원본
-- **원본 위치(맥, 2026-11-21~)**: 11/23 수동 실행 요청에 `~/Downloads/여행영상/<YYYY-MM_장소>/` (예: 2026-10_싱가포르말레이시아)로 적혀 옴 — 접근 승인 전이라 실제 확인은 아직. 확인되면 이 줄 확정. 맥 `scotts-macbook-air-local`에 연결 폴더 없음. 접근 없이 보이는 이름만: ~/Movies 안엔 `TV`만, ~/Pictures 안엔 `Photos Library.photoslibrary`(아이폰 동기화면 원본은 여기 originals/ 안일 가능성). ~/Desktop·~/Documents·~/Downloads는 승인 전엔 목록 안 보임. 11/21 회차에 Desktop·Documents·Movies·Pictures 접근 요청 → 승인되면 이후 회차는 바로 device_list_dir 가능. 위치 확정되면 이 줄을 실제 경로로 바꿀 것.
+- **원본 위치(확정 2026-11-30)**: 세준 맥 `~/Downloads/여행영상/<YYYY-MM_장소>/` (device_request_folder_access로 한 번 요청 → 승인됨). `_중복`은 쓰지 않음. 작업물은 `_한장면_미리보기/` 안에(시트·조각·초안). 맥(Linux VM) ffmpeg에서 while-read 루프 쓸 땐 `-nostdin` 필수(안 그러면 heredoc을 삼켜 파일명이 깨짐).
+- 2026-07 오키나와: GoPro 1920×1080 가로(H.265, 원본 오디오 있음) → 608×1080 크롭 후 1080×1920 업스케일이라 약간 무름(hqdn3d+unsharp로 보정). 아이·가족 얼굴이 많아 수중 물고기·동굴·풍경·뒷모습 위주로만 쓸 것
 - (예전) 윈도우 PC 경로는 더 이상 안 씀:
 - PC `C:\Users\bluec\Videos\TripDownloads\<YYYY-MM_Place>\` (여행별 폴더, 아이폰 원본). 2025-11 아이슬란드, 2026-04 유럽(644개), 05 방콕(폴더 안 대부분은 한국 가족 영상 — 방콕은 5/19~20뿐, 아이 나오는 가족 영상 쓰지 말 것), 06 체코·베를린, 07 오키나와, 08 터키, 09 발리, 10 싱가포르·말레이시아.
 - 가져오기: mcp__remote-devices__device_list_dir → device_stage_files(50개·500MB/회, 400MB 넘는 파일 불가) → /mnt/user-data/uploads/Videos/TripDownloads/<폴더>/
@@ -23,5 +24,6 @@
 - Metricool brand 7580610: IG·FB 릴스·Threads 한 게시물 + YouTube 쇼츠 따로. 첫 댓글 링크 https://probe2928-crypto.github.io/yeobaek/go/?r=<tag>. 캡션 끝에 '영상: 인생준준 직접 촬영 · 음악 자체 제작 · 내레이션 AI 음성'. 기존 예약과 시간 겹치지 않게(getScheduledPosts).
 
 ## 개선 기록
+- 2026-11-30 한장면: example_okinawa.py — ① 원본 현장음 SFX 믹스(물속 소리·입수 소리를 해당 컷 위치에 adelay로) ② 하이라이트 직전 0.35초 음악 드롭 ③ 엔딩 문구 순차 등장(end1→0.5초 뒤 end2) ④ 컷별 시작 오프셋(4번째 값)으로 얼굴 나오는 구간 피하기 ⑤ 같은 오버레이가 이어지는 컷은 하나로 합쳐 깜빡임 방지(단, 다음 컷에 다시 붙으면 페이드 재시작 — 다음엔 챕터 라벨을 구간 전체 1개로). 남은 숙제: 트루 피크 +0.5dBFS → alimiter 0.9로 부족, loudnorm TP=-1 추가 필요 / 챕터 라벨·위치 칩 1.5배 / 현장음 게인 더 크게.
 - 2026-11-09 이한결: 하단 노란 진행 바(spec progress, 기본 켬) + vo_span(멘트 하나를 여러 컷에 걸쳐 깔아 한 컷을 길게 끌지 않음) + 컷별 minspeed(정지 피사체 슬로모)·cap_y(자막 높이). 예시 example_prague.py. 검수용 1초 프레임 시트는 /home/claude/reel/fsheet.py 방식(영상 경로, 출력 jpg).
 - 2026-11-09 2회차 이한결: 휩 전환(컷 경계 앞뒤 2~3프레임 가로 모션 블러 dblur, 플래시 없는 컷에 기본 적용, spec/컷 whip=False로 끔). 예시 example_berlin.py. 성우가 길면 로컬 atempo 1.12로 30초 안에 맞춤(vo/be_a3).
