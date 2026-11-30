@@ -1,0 +1,166 @@
+[
+ {
+  "id": "own31-kk-food",
+  "bg": "bg_own31.jpg",
+  "l1": "코타키나발루 가면",
+  "l2": "<span class=y>이건 무조건</span>먹어",
+  "s1": 126,
+  "s2": 138,
+  "top": 760
+ },
+ {
+  "id": "own30-sg-bike-parking",
+  "bg": "bg_own30.jpg",
+  "l1": "싱가포르 자전거",
+  "l2": "<span class=y>막 세우면</span>정지",
+  "s1": 138,
+  "s2": 150,
+  "top": 1000,
+  "pill": "🇸🇬 싱가포르 공유자전거",
+  "pt": 232
+ },
+ {
+  "id": "own29-kk-market",
+  "bg": "bg_own29.jpg",
+  "l1": "코타키나발루 야시장",
+  "l2": "<span class=y>오늘 저녁</span>이거",
+  "s1": 112,
+  "s2": 146,
+  "top": 1000,
+  "hide": [
+   [
+    1340,
+    130
+   ]
+  ]
+ },
+ {
+  "id": "own28-kk-sunset",
+  "bg": "bg_own28.jpg",
+  "l1": "코타키나발루에서",
+  "l2": "<span class=y>제일 비싼 건</span>공짜",
+  "s1": 118,
+  "s2": 126,
+  "top": 1000,
+  "hide": [
+   [
+    1330,
+    130
+   ]
+  ]
+ },
+ {
+  "id": "own27-hawker-chope-r",
+  "bg": "bg_own27.jpg",
+  "l1": "이 휴지 있으면",
+  "l2": "<span class=y>절대 앉지 마</span>",
+  "s1": 150,
+  "s2": 150,
+  "top": 760
+ },
+ {
+  "id": "own26-kk-sapi",
+  "bg": "bg_own26.jpg",
+  "l1": "섬 내리자마자",
+  "l2": "<span class=y>얘가 마중 나옴</span>",
+  "s1": 146,
+  "s2": 136,
+  "top": 1010,
+  "hide": [
+   [
+    990,
+    280
+   ]
+  ]
+ },
+ {
+  "id": "own25-hawker-kopi",
+  "bg": "bg_own25.jpg",
+  "l1": "싱가포르에서 커피",
+  "l2": "<span class=y>그냥 시키면</span>안 돼",
+  "s1": 118,
+  "s2": 130,
+  "top": 1050
+ },
+ {
+  "id": "own24-prague-evening3",
+  "bg": "bg_own24.jpg",
+  "l1": "프라하 저녁엔",
+  "l2": "<span class=y>이 3개</span>면 끝",
+  "s1": 150,
+  "s2": 160,
+  "top": 1000
+ },
+ {
+  "id": "own23-berlin-5spots",
+  "bg": "bg_own23.jpg",
+  "l1": "베를린 처음이면",
+  "l2": "<span class=y>이 5곳</span>만 가",
+  "s1": 136,
+  "s2": 160,
+  "top": 1000,
+  "pill": "🇩🇪 베를린 커리부어스트&nbsp;&nbsp;&nbsp;",
+  "pt": 312,
+  "hide": [
+   [
+    990,
+    340
+   ],
+   [
+    300,
+    130
+   ]
+  ]
+ },
+ {
+  "id": "own22-prague-castle4",
+  "bg": "bg_own22.jpg",
+  "l1": "프라하 성 가면",
+  "l2": "<span class=y>이 4곳</span>은 꼭",
+  "s1": 146,
+  "s2": 160,
+  "top": 1000,
+  "pill": "🇨🇿 성 비투스 대성당&nbsp;&nbsp;&nbsp;",
+  "pt": 312,
+  "hide": [
+   [
+    990,
+    340
+   ],
+   [
+    300,
+    130
+   ]
+  ]
+ },
+ {
+  "id": "own21-prague-years",
+  "bg": "bg_own21.jpg",
+  "l1": "600년 된 시계가",
+  "l2": "<span class=y>아직도</span>돌아감",
+  "s1": 136,
+  "s2": 156,
+  "top": 1000,
+  "pill": "🇨🇿 프라하 천문시계&nbsp;&nbsp;&nbsp;",
+  "pt": 312,
+  "hide": [
+   [
+    990,
+    340
+   ],
+   [
+    300,
+    130
+   ]
+  ]
+ },
+ {
+  "id": "own15-bkk-business",
+  "bg": "bg_own15b.jpg",
+  "l1": "방콕 비즈니스 행사",
+  "l2": "<span class=y>이런 데 가봄</span>",
+  "s1": 114,
+  "s2": 146,
+  "top": 1040
+ }
+]

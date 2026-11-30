@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BH;src:url(file:///home/claude/r3/fonts/BlackHanSans-Regular.ttf)}
+@font-face{font-family:PB;src:url(file:///home/claude/r3/fonts/Pretendard-Black.otf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+.bg{position:absolute;inset:0;background:url(%BG%) center/cover;filter:saturate(1.15) contrast(1.06)}
+.sh{position:absolute;left:0;right:0;top:%TOP%px;height:520px;transform:translateY(-60px);background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.35),rgba(0,0,0,0) 70%)}
+.t{position:absolute;left:0;right:0;top:%TOP%px;text-align:center}
+.o{font-family:BH;color:#fff;-webkit-text-stroke:16px #111;paint-order:stroke fill;line-height:1.12;white-space:nowrap;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+.y{display:inline-block;background:#ffd60a;color:#111;-webkit-text-stroke:0;padding:12px 30px 0;border-radius:20px;margin:6px 10px 0 0;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.hide{position:absolute;left:0;right:0;backdrop-filter:blur(22px) brightness(.8);-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+.pill{display:%PD%;position:absolute;left:30px;top:%PT%px;font-family:PB;font-size:46px;color:#fff;background:rgba(12,12,12,.92);padding:16px 34px 14px;border-radius:999px}
+</style></head><body><div class="bg"></div><div class="sh"></div>
+%HIDE%<div class="pill">%PILL%</div>
+<div class="t"><div class="o" style="font-size:%S1%px">%L1%</div><div class="o" style="font-size:%S2%px">%L2%</div></div>
+</body></html>
