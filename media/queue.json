@@ -2,6 +2,16 @@
   "note": "인생준준 릴스 게시 대기열 — 사용자 PC의 'Lifejunjun Reels' 작업(월·수·금 10:00)이 아직 안 올린 항목을 위에서부터 하나씩 게시",
   "items": [
     {
+      "id": "own-32-sg-hawker-food",
+      "video": "media/own32-sg-hawker-food.mp4",
+      "cover": "media/own32-sg-hawker-food.jpg",
+      "spec": "tools/mg/specs/sg_food/sg.html",
+      "caption": "(저장•공유) 싱가포르 호커센터 가면 이건 무조건 먹어 🍛\n\n📌 이코노미 라이스 — 밥 위에 반찬 골라 담고, 고른 만큼 계산\n📌 미 시암 (Mee Siam) — 새콤달콤하고 살짝 매운 국물 쌀국수\n📌 미 르부스 (Mee Rebus) — 걸쭉한 소스에 노란 면\n📌 치킨윙 라이스 — 이 집은 S$2.50 (2026년 10월 메뉴판 가격, 바뀔 수 있어요)\n\n싱가포르 꿀팁 더 보기 → 프로필 링크\n영상: 인생준준 직접 촬영(싱가포르) · 음악 자체 제작 · 내레이션 AI 음성\n\n#싱가포르 #싱가포르여행 #싱가포르맛집 #호커센터 #싱가포르음식 #해외여행꿀팁 #인생준준",
+      "link": "https://probe2928-crypto.github.io/yeobaek/go/?r=sgfood",
+      "created": "2026-12-02",
+      "note": "tag=sgfood · 28.6초 · 먹방 리스트 포맷 · 첫 프레임=커버 v2 스타일 · 2~4번은 가게 메뉴판 사진(직접 촬영) · 검토 6.0→7.0→7.5 · 세준 'ㄱ' 대기 · 게시는 Metricool(커버 지정 가능) 우선"
+    },
+    {
       "id": "own-31-kk-food",
       "video": "media/own31-kk-food.mp4",
       "cover": "media/own31-kk-food.jpg",
