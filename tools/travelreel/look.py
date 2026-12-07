@@ -63,7 +63,7 @@ def measure(seg):
     return {'y': round(float(v[0]), 3), 'sat': round(float(v[1]), 3), 'cool': round(float(v[2]), 3)}
 
 
-def match_filters(segs, lut=None, target=None):
+def match_filters(segs, lut=None, target=None, wb_scale=0.5):
     m = {s: measure(s) for s in segs}
     ok = {s: v for s, v in m.items() if v}
     if not target:
@@ -72,11 +72,24 @@ def match_filters(segs, lut=None, target=None):
     for s, v in ok.items():
         br = max(-0.08, min(0.08, (target['y'] - v['y']) * 0.8))          # 노출 차이 80%만 보정
         sa = max(0.8, min(1.2, target['sat'] / max(v['sat'], 1e-3)))     # 채도 ±20% 안에서
-        wb = max(-0.06, min(0.06, (v['cool'] - target['cool']) * 0.5))   # 색온도: 차가우면 +R
+        wb = max(-0.06, min(0.06, (v['cool'] - target['cool']) * wb_scale))   # 색온도: 차가우면 +R
         f = f'eq=brightness={br:.3f}:saturation={sa:.3f},colorbalance=rm={wb:.3f}:bm={-wb:.3f}'
         if lut: f += f",lut3d='{lut}'"
         out[os.path.basename(s)] = {'measure': v, 'filter': f}
     return target, out
+
+
+def match_groups(seg_dir, groups, lut=None, wb=None):
+    """(2026-12-07 한장면) 그룹별 목표 매칭: 낮·노을·밤을 한 중앙값에 맞추면 밤이 들뜨고 바다가 누레진다.
+    groups={'day': ['a1', ...], 'night': [...]} → 그룹마다 따로 중앙값에 맞춘다.
+    wb={'day': 0.15} 처럼 그룹별 색온도 보정 강도(기본 0.5, 바다·하늘 위주 낮 컷은 0.1~0.2 권장).
+    반환: {seg이름(확장자 없음): filter}"""
+    res = {}
+    for g, names in groups.items():
+        segs = [os.path.join(seg_dir, n + '.mp4') for n in names]
+        _, out = match_filters(segs, lut, wb_scale=(wb or {}).get(g, 0.5))
+        for k, v in out.items(): res[k[:-4]] = v['filter']
+    return res
 
 
 if __name__ == '__main__':
