@@ -2,6 +2,16 @@
   "note": "인생준준 릴스 게시 대기열 — 사용자 PC의 'Lifejunjun Reels' 작업(월·수·금 10:00)이 아직 안 올린 항목을 위에서부터 하나씩 게시",
   "items": [
     {
+      "id": "own-33-kl-food",
+      "video": "media/own33-kl-food.mp4",
+      "cover": "media/own33-kl-food.jpg",
+      "spec": "tools/mg/specs/kl_food/kl.html",
+      "caption": "(저장•공유) 쿠알라룸푸르 가면 이건 무조건 먹어 🇲🇾\n\n📌 나시고렝 램찹 — 바나나잎 위에 양갈비+볶음밥, 이 집 RM31.90\n📌 생수박 주스 — 더운 날엔 이게 최고\n📌 나시 캄푸르 — 밥 위에 먹고 싶은 반찬 골라 담기\n📌 돼지고기 국수(猪肉粉) — 한 그릇 RM10부터 (토마토·여주 국물도 있어요)\n\n※ 가격은 2026년 10월 메뉴판 기준이에요. 바뀔 수 있어요.\n\n말레이시아 꿀팁 더 보기 → 프로필 링크\n영상: 인생준준 직접 촬영(쿠알라룸푸르) · 음악 자체 제작 · 내레이션 AI 음성\n\n#쿠알라룸푸르 #쿠알라룸푸르여행 #쿠알라룸푸르맛집 #말레이시아여행 #말레이시아음식 #해외여행꿀팁 #인생준준",
+      "link": "https://probe2928-crypto.github.io/yeobaek/go/?r=klfood",
+      "created": "2026-12-09",
+      "note": "tag=klfood · 29.5초 · 먹방 리스트 포맷 · 원본: 데스크톱 동영상/여행/2026-10_싱가폴말레이시아 (IMG_2209·2205·2212·2232·2175) · 가격 메뉴판 확인(RM31.90 행 정렬 검토 통과, RM10/11) · 검토 7.2→8.0 · 세준 'ㄱ' 대기"
+    },
+    {
       "id": "own-32-sg-hawker-food",
       "video": "media/own32-sg-hawker-food.mp4",
       "cover": "media/own32-sg-hawker-food.jpg",

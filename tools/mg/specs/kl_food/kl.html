@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PB;src:url(../fonts/Pretendard-Black.otf)}
+@font-face{font-family:PS;src:url(../fonts/Pretendard-SemiBold.otf)}
+@font-face{font-family:BH;src:url(../fonts/BlackHanSans-Regular.ttf)}
+:root{--y:#ffd60a;--ink:#111}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent}
+#stage{position:absolute;inset:0;overflow:hidden}
+.c{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;transform-origin:50% 50%}
+.o{font-family:BH;color:#fff;-webkit-text-stroke:14px #111;paint-order:stroke fill;line-height:1.1;filter:drop-shadow(0 8px 18px rgba(0,0,0,.5))}
+.yb{display:inline-block;background:var(--y);color:var(--ink);-webkit-text-stroke:0;padding:10px 26px 0;border-radius:18px;margin-right:10px}
+.cap{font-family:PB;font-size:66px;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+.cap b{color:var(--y)}
+.chip{position:absolute;left:56px;top:250px;display:flex;align-items:center;gap:16px;background:rgba(15,15,15,.82);border-radius:999px;padding:12px 34px 12px 14px;font-family:PB;font-size:60px;color:#fff;white-space:nowrap;transform-origin:0 50%}
+.chip i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:78px;height:78px;border-radius:50%;background:var(--y);color:var(--ink);font-family:BH;font-size:54px}
+.price{position:absolute;font-family:BH;font-size:92px;color:var(--ink);background:var(--y);padding:16px 34px 4px;border-radius:16px;transform:rotate(-4deg);box-shadow:0 10px 30px rgba(0,0,0,.45);transform-origin:50% 50%;white-space:nowrap}
+.sm{position:absolute;left:0;right:0;text-align:center;font-family:PS;font-size:40px;color:rgba(255,255,255,.92);text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.bx{display:inline-block;background:rgba(10,10,10,.8);color:#fff;font-family:PB;font-size:50px;padding:14px 28px 12px;border-radius:10px}
+.bx b{color:var(--y)}
+.flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head><body><div id="stage">
+<!-- hook -->
+<div class="c" id="h0" style="top:430px"><span class="bx" style="font-size:72px;padding:16px 34px 12px">🇲🇾 현지 음식 <b>4가지</b></span></div>
+<div class="c o" id="h1" style="top:610px;font-size:108px">쿠알라룸푸르 가면</div>
+<div class="c o" id="h2" style="top:770px;font-size:136px"><span class="yb">이건 무조건</span>먹어</div>
+<div class="chip" id="k1"><i>1</i>나시고렝 램찹</div>
+<div class="c cap" id="t1a" style="top:1470px">바나나잎 위에 <b>양갈비+볶음밥</b></div>
+<div class="price" id="p1" style="left:90px;top:1290px">이 집 RM31.90</div>
+<div class="c cap" id="t1b" style="top:1470px;font-size:56px">메뉴판 가격 · <b>2026년 10월</b></div>
+<div class="chip" id="k2"><i>2</i>생수박 주스</div>
+<div class="c cap" id="t2" style="top:1470px">더운 날엔 <b>이게 최고</b> 🍉</div>
+<div class="chip" id="k3"><i>3</i>나시 캄푸르</div>
+<div class="c cap" id="t3" style="top:1470px">반찬 <b>골라 담는</b> 밥 🍛</div>
+<div class="chip" id="k4"><i>4</i>돼지고기 국수 (猪肉粉)</div>
+<div class="price" id="p4" style="left:90px;top:400px">한 그릇 RM10~</div>
+<div class="c cap" id="t4" style="top:1470px;font-size:56px">토마토·여주 국물도 <b>골라요</b></div>
+<div class="c o" id="e1" style="top:560px;font-size:110px">저장해두고</div>
+<div class="c o" id="e2" style="top:700px;font-size:104px"><span class="yb">쿠알라룸푸르 가서</span></div>
+<div class="c o" id="e3" style="top:840px;font-size:110px">꺼내보세요</div>
+<div class="c" id="e4" style="top:1470px"><span class="bx">말레이시아 꿀팁 👉 <b>프로필 링크</b></span></div>
+</div>
+<script src="../mg/mg.js"></script>
+<script>
+const {T,set}=MG;
+const OUT=(els,t,d=0.18)=>T(els,t,d,{opacity:[1,0],scale:[1,1.05]},'in');
+const IN=(els,t,d=0.28)=>T(els,t,d,{opacity:[0,1],y:[30,0]},'out');
+const POPC=(el,t)=>T(el,t,0.32,{opacity:[0,1],scale:[0.6,1]},'back');
+const CHIP=(el,t)=>T(el,t,0.3,{opacity:[0,1],x:[-80,0]},'out');
+const STAMP=(el,t)=>T(el,t,0.35,{opacity:[0,1],scale:[2.2,1]},'back');
+set(['#h0','#h1','#h2'],0,{opacity:1});
+T('#h2',1.8,0.16,{scale:[1,1.08]},'out'); T('#h2',1.96,0.25,{scale:[1.08,1]},'inOut');
+OUT(['#h0','#h1','#h2'],3.06);
+CHIP('#k1',3.35); POPC('#t1a',5.55); OUT('#t1a',7.7); STAMP('#p1',9.05); IN('#t1b',9.5); OUT(['#k1','#p1','#t1b'],11.05);
+CHIP('#k2',11.35); POPC('#t2',13.35); OUT(['#k2','#t2'],15.28);
+CHIP('#k3',15.55); POPC('#t3',18.2); OUT(['#k3','#t3'],20.3);
+CHIP('#k4',20.6); STAMP('#p4',23.5); IN('#t4',23.0); OUT(['#k4','#p4','#t4'],24.88);
+IN('#e1',25.15); IN('#e2',26.15); IN('#e3',27.1); IN('#e4',27.4);
+T('#e2',26.45,3.0,{scale:[1,1.04]},'lin');
+MG.init(); window.__seek=MG.seek; MG.seek(0);
+</script></body></html>
