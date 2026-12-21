@@ -1,5 +1,14 @@
 [
  {
+  "id": "own35-my-food",
+  "bg": "bg_own35.jpg",
+  "l1": "말레이시아 가면",
+  "l2": "<span class=y>이건 무조건</span>먹어",
+  "s1": 130,
+  "s2": 150,
+  "top": 560
+ },
+ {
   "id": "own34-kk-todo",
   "bg": "bg_own34.jpg",
   "l1": "코타키나발루 가면",

@@ -2,6 +2,16 @@
  "note": "인생준준 릴스 게시 대기열 — 사용자 PC의 'Lifejunjun Reels' 작업(월·수·금 10:00)이 아직 안 올린 항목을 위에서부터 하나씩 게시",
  "items": [
   {
+   "id": "own-35-my-food",
+   "video": "media/own35-my-food.mp4",
+   "cover": "media/own35-my-food.jpg",
+   "spec": "tools/mg/specs/my_food/my.html",
+   "caption": "말레이시아 여행 음식, 이건 무조건 먹어 🇲🇾 (저장해두세요)\n\n📌 코타키나발루 소고기 국수 — 고기·완자 듬뿍\n📌 나시르막 — 말레이시아 국민 음식. 에어아시아 기내식(Pak Nasser's)으로도 나와요. 현지 노점 나시르막은 더 맛있어요\n📌 화이트커피 — 진하고 부드러워서 아침에 딱\n\n말레이시아 같이 갈 사람 → 프로필 링크\n영상: 인생준준 직접 촬영(코타키나발루·에어아시아 기내) · 음악 자체 제작 · 내레이션 AI 음성\n\n#말레이시아여행 #말레이시아음식 #코타키나발루 #코타키나발루맛집 #나시르막 #에어아시아 #화이트커피 #동남아여행 #인생준준",
+   "link": "https://probe2928-crypto.github.io/yeobaek/go/?r=myfood",
+   "created": "2026-12-21",
+   "note": "tag=myfood · 24.5초 · '이건 무조건 먹어' 3가지 · 원본: 데스크톱 여행/2026-10 (IMG_2668·2671·2420·2794) · 마라탕(2345·2366)은 검토에서 '한국에도 흔함·마라 근거 없음'으로 빼고 나시르막 교체 · 검토 7.0→7.6 · 세준 'ㄱ' 대기"
+  },
+  {
    "id": "own-34-kk-todo",
    "video": "media/own34-kk-todo.mp4",
    "cover": "media/own34-kk-todo.jpg",
