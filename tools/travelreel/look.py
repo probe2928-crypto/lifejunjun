@@ -20,22 +20,28 @@ def _curve(x):  # 약한 S커브: 원본 85% + smoothstep 15%
     return 0.85 * x + 0.15 * x * x * (3 - 2 * x)
 
 
-def make_lut(path):
+def make_lut(path, style='travel'):
+    """style='travel'(바다·하늘 위주, 노랑/주황 -12%) | 'food'(2026-12-26 한장면: 먹방 편 — 국물·소스·튀김의
+    주황/빨강 채도 +10%, 채소 초록 +8%, 파랑 그대로, 하이라이트 조금 더 따뜻하게. travel LUT를 음식에 쓰면
+    국물이 회색빛·소스가 탁해짐)"""
     g = np.linspace(0, 1, N)
-    lines = ['TITLE "lifejunjun_travel"', f'LUT_3D_SIZE {N}']
+    lines = [f'TITLE "lifejunjun_{style}"', f'LUT_3D_SIZE {N}']
+    food = style == 'food'
     for b in g:          # .cube 순서: R이 가장 빨리 변함
         for gg in g:
             for r in g:
                 rgb = np.array([r, gg, b])
                 y = 0.2126 * r + 0.7152 * gg + 0.0722 * b
                 # 그림자 청록 / 하이라이트 따뜻
-                sh = (1 - y) ** 2 * 0.035; hi = y ** 2 * 0.03
+                sh = (1 - y) ** 2 * (0.02 if food else 0.035); hi = y ** 2 * (0.045 if food else 0.03)
                 rgb = rgb + np.array([-sh + hi, sh * 0.4, sh - hi * 0.8])
                 # 채도: 파랑·청록 +, 노랑·주황(피부·논 과채도) -
                 mx, mn = rgb.max(), rgb.min(); c = mx - mn
                 if c > 1e-4:
                     hue = (np.degrees(np.arctan2(np.sqrt(3) * (rgb[1] - rgb[2]), 2 * rgb[0] - rgb[1] - rgb[2])) + 360) % 360
-                    if 170 <= hue <= 250: k = 1.12
+                    if food:
+                        k = 1.10 if (hue <= 50 or hue >= 340) else 1.08 if 75 <= hue <= 160 else 1.0
+                    elif 170 <= hue <= 250: k = 1.12
                     elif 30 <= hue <= 75: k = 0.88
                     else: k = 1.0
                     yy = 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]
